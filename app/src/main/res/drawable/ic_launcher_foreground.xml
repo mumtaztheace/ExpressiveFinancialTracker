@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered inside 66dp adaptive safe zone (21..87) -->
+
+    <!-- Back card / tally sheet peeking above wallet in mint container -->
+    <path
+        android:fillColor="#AFF0D3"
+        android:pathData="M34,36 L70,29 C73.3,28.4 76.4,30.6 77,33.9 L78,39 L33,39 Z" />
+
+    <!-- Soft wallet body -->
+    <path
+        android:fillColor="#E5FFF1"
+        android:pathData="M29,40 L79,40 C82.3,40 85,42.7 85,46 L85,72 C85,76.4 81.4,80 77,80 L31,80 C26.6,80 23,76.4 23,72 L23,46 C23,42.7 25.7,40 29,40 Z" />
+
+    <!-- Minimal tally bars inside wallet (ascending rhythm) -->
+    <path
+        android:fillColor="#2B6A53"
+        android:pathData="M33,63 C33,61.3 34.3,60 36,60 C37.7,60 39,61.3 39,63 L39,70 C39,71.7 37.7,73 36,73 C34.3,73 33,71.7 33,70 Z" />
+    <path
+        android:fillColor="#2B6A53"
+        android:pathData="M43,56 C43,54.3 44.3,53 46,53 C47.7,53 49,54.3 49,56 L49,70 C49,71.7 47.7,73 46,73 C44.3,73 43,71.7 43,70 Z" />
+    <path
+        android:fillColor="#2B6A53"
+        android:pathData="M53,49 C53,47.3 54.3,46 56,46 C57.7,46 59,47.3 59,49 L59,70 C59,71.7 57.7,73 56,73 C54.3,73 53,71.7 53,70 Z" />
+
+    <!-- Expressive side wallet clasp pill -->
+    <path
+        android:fillColor="#1B5C46"
+        android:pathData="M68,54 L85,54 L85,66 L68,66 C64.7,66 62,63.3 62,60 C62,56.7 64.7,54 68,54 Z" />
+
+    <!-- Warm terracotta accent dot on clasp (echoes secondary token) -->
+    <path
+        android:fillColor="#FFB59E"
+        android:pathData="M71,60m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0" />
+</vector>

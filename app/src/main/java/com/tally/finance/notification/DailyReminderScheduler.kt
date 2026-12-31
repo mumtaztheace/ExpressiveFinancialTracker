@@ -37,7 +37,7 @@ class DailyReminderReceiver : BroadcastReceiver() {
         )
 
         val notification = NotificationCompat.Builder(context, CHANNEL_ID)
-            .setSmallIcon(android.R.drawable.ic_menu_edit)
+            .setSmallIcon(R.drawable.ic_notification_tally)
             .setContentTitle(context.getString(R.string.reminder_notif_title))
             .setContentText(context.getString(R.string.reminder_notif_body))
             .setContentIntent(pendingOpen)
