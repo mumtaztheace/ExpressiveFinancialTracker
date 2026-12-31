@@ -40,7 +40,6 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -139,6 +138,32 @@ fun TallyNavHost(
     val currentRoute = navBackStackEntry?.destination?.route
     val showBottomBar = currentRoute in setOf(Routes.HOME, Routes.REPORTS, Routes.SETTINGS)
 
+    fun navigateToTab(route: String) {
+        if (currentRoute == route) return
+        if (route == Routes.HOME) {
+            val popped = navController.popBackStack(
+                route = Routes.HOME,
+                inclusive = false,
+                saveState = true
+            )
+            if (!popped) {
+                navController.navigate(Routes.HOME) {
+                    popUpTo(navController.graph.id) { inclusive = true }
+                    launchSingleTop = true
+                }
+            }
+            return
+        }
+        navController.navigate(route) {
+            popUpTo(Routes.HOME) {
+                inclusive = false
+                saveState = true
+            }
+            launchSingleTop = true
+            restoreState = true
+        }
+    }
+
     Scaffold(
         containerColor = MaterialTheme.colorScheme.surface,
         snackbarHost = { SnackbarHost(snackbarHostState) },
@@ -147,15 +172,7 @@ fun TallyNavHost(
                 TallyBottomBar(
                     tabs = bottomTabs,
                     currentRoute = currentRoute,
-                    onSelect = { route ->
-                        navController.navigate(route) {
-                            popUpTo(navController.graph.findStartDestination().id) {
-                                saveState = true
-                            }
-                            launchSingleTop = true
-                            restoreState = true
-                        }
-                    }
+                    onSelect = ::navigateToTab
                 )
             }
         }
@@ -185,7 +202,7 @@ fun TallyNavHost(
                     },
                     onShowAllByDay = { navController.navigate(Routes.history(HistoryMode.BY_DAY)) },
                     onShowAllFlat = { navController.navigate(Routes.history(HistoryMode.FLAT)) },
-                    onOpenSettings = { navController.navigate(Routes.SETTINGS) }
+                    onOpenSettings = { navigateToTab(Routes.SETTINGS) }
                 )
             }
 
@@ -194,7 +211,7 @@ fun TallyNavHost(
                     allTransactions = allTransactions,
                     preferences = preferences,
                     locale = locale,
-                    onOpenSettings = { navController.navigate(Routes.SETTINGS) }
+                    onOpenSettings = { navigateToTab(Routes.SETTINGS) }
                 )
             }
 
