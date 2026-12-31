@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tally_surface_light">#F2FCF5</color>
+    <color name="tally_surface_dark">#07100D</color>
+    <color name="tally_primary">#2B6A53</color>
+</resources>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tally</string>
+
+    <!-- Navigasi bawah -->
+    <string name="nav_home">Utama</string>
+    <string name="nav_reports">Laporan</string>
+    <string name="nav_settings">Setelan</string>
+
+    <!-- Umum -->
+    <string name="expense">Pengeluaran</string>
+    <string name="income">Pemasukan</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="edit">Ubah</string>
+    <string name="close">Tutup</string>
+    <string name="back">Kembali</string>
+    <string name="more_options">Opsi lainnya</string>
+    <string name="all">Semua</string>
+    <string name="confirm">Konfirmasi</string>
+    <string name="entries_count">%1$d catatan</string>
+    <string name="entries_this_month">%1$d catatan bulan ini</string>
+
+    <!-- Utama -->
+    <string name="today_title">Hari Ini, %1$s</string>
+    <string name="daily_net">Selisih harian</string>
+    <string name="add">Tambah</string>
+    <string name="quick_log">Catat cepat</string>
+    <string name="tap_to_fill">Ketuk untuk isi</string>
+    <string name="today_activity">Aktivitas hari ini</string>
+    <string name="card_view">Tampilan kartu</string>
+    <string name="list_view">Tampilan daftar</string>
+    <string name="no_entries_today">Belum ada catatan hari ini</string>
+    <string name="no_entries_today_sub">Ketuk Tambah atau pilih preset cepat di atas untuk mulai mencatat.</string>
+    <string name="show_all">Tampilkan semua</string>
+    <string name="summary_by_day">Ringkasan per hari</string>
+    <string name="show_all_per_tx">Tampilkan semua (per transaksi)</string>
+
+    <!-- Preset cepat -->
+    <string name="preset_coffee">Kopi</string>
+    <string name="preset_food">Makan</string>
+    <string name="preset_transport">Transport</string>
+    <string name="preset_income">Masuk</string>
+
+    <!-- Tambah / Ubah Transaksi -->
+    <string name="add_transaction">Tambah transaksi</string>
+    <string name="edit_transaction">Ubah transaksi</string>
+    <string name="amount">Nominal</string>
+    <string name="category">Kategori</string>
+    <string name="date">Tanggal</string>
+    <string name="wallet">Dompet</string>
+    <string name="note">Catatan</string>
+    <string name="note_placeholder">Makan siang, kopi, atau belanja</string>
+    <string name="note_hint">Keterangan singkat (opsional)</string>
+    <string name="save_expense">Simpan pengeluaran</string>
+    <string name="save_income">Simpan pemasukan</string>
+    <string name="update_transaction">Perbarui transaksi</string>
+    <string name="delete_transaction">Hapus transaksi</string>
+    <string name="delete_transaction_confirm">Hapus transaksi ini? Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="invalid_amount">Masukkan nominal lebih dari 0</string>
+    <string name="select_wallet">Pilih dompet</string>
+
+    <!-- Riwayat -->
+    <string name="all_by_day">Semua catatan per hari</string>
+    <string name="all_transactions">Semua transaksi</string>
+    <string name="search_hint">Cari catatan atau kategori</string>
+    <string name="no_transactions_found">Belum ada transaksi</string>
+    <string name="no_transactions_found_sub">Ubah filter pencarian atau tambahkan transaksi baru.</string>
+
+    <!-- Laporan -->
+    <string name="reports_title">Laporan</string>
+    <string name="period_today">Hari Ini</string>
+    <string name="period_week">Minggu Ini</string>
+    <string name="period_month">Bulan Ini</string>
+    <string name="period_last_month">Bulan Lalu</string>
+    <string name="net_balance">Selisih bersih</string>
+    <string name="saved_rate">%1$s ditabung</string>
+    <string name="top_expense_categories">Top kategori pengeluaran</string>
+    <string name="top_income_categories">Top kategori pemasukan</string>
+    <string name="categories_count">%1$d kategori</string>
+    <string name="percent_expense">%1$d%% pengeluaran</string>
+    <string name="by_category">Per kategori</string>
+    <string name="chart_mode">Grafik</string>
+    <string name="monthly_report">Laporan Per Bulan</string>
+    <string name="monthly_report_sub">Bandingkan total bulanan</string>
+    <string name="weekly_report">Laporan Per Minggu</string>
+    <string name="weekly_report_sub">Pantau pengeluaran 7 hari</string>
+    <string name="no_data_period">Belum ada data pada periode ini</string>
+    <string name="no_data_period_sub">Tambahkan transaksi untuk melihat rincian dan grafik keuanganmu.</string>
+
+    <!-- Setelan -->
+    <string name="settings_title">Setelan</string>
+    <string name="profile_name">Dompet Lokal</string>
+    <string name="profile_sub">Rekening Utama</string>
+    <string name="badge_offline">Lokal</string>
+    <string name="general">Umum</string>
+    <string name="currency">Mata uang</string>
+    <string name="monthly_cycle">Siklus bulanan</string>
+    <string name="cycle_start_day">Mulai tanggal %1$d</string>
+    <string name="daily_reminder">Pengingat harian</string>
+    <string name="reminder_time">Setiap pukul 20.00</string>
+    <string name="language">Bahasa</string>
+    <string name="language_english">English</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="appearance">Tampilan</string>
+    <string name="theme_system">Ikuti sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="categories_and_data">Kategori &amp; data</string>
+    <string name="manage_categories">Kelola kategori</string>
+    <string name="categories_summary">%1$d keluar · %2$d masuk</string>
+    <string name="backup_restore">Cadangkan &amp; pulihkan</string>
+    <string name="backup_restore_sub">Ekspor JSON / CSV lokal</string>
+    <string name="last_backup">Terakhir diekspor: %1$s</string>
+    <string name="export_json">Ekspor cadangan JSON</string>
+    <string name="export_csv">Ekspor CSV</string>
+    <string name="import_json">Pulihkan dari JSON</string>
+    <string name="backup_success">Cadangan berhasil diekspor</string>
+    <string name="restore_success">Berhasil memulihkan %1$d transaksi</string>
+    <string name="backup_error">Gagal memproses file</string>
+    <string name="delete_all_transactions">Hapus semua transaksi</string>
+    <string name="delete_all_confirm">Ini akan menghapus permanen seluruh transaksi di perangkat ini. Kategori tetap disimpan.</string>
+    <string name="all_deleted">Semua transaksi telah dihapus</string>
+
+    <!-- Kelola Kategori -->
+    <string name="add_category">Tambah kategori</string>
+    <string name="category_name">Nama kategori</string>
+    <string name="category_icon">Ikon</string>
+    <string name="category_color">Warna aksen</string>
+    <string name="cannot_delete_last">Minimal satu kategori harus tersisa</string>
+    <string name="default_badge">Bawaan</string>
+
+    <!-- Notifikasi -->
+    <string name="reminder_channel_name">Pengingat Harian</string>
+    <string name="reminder_notif_title">Catat transaksi hari ini</string>
+    <string name="reminder_notif_body">Pastikan catatan keuangan Tally kamu selalu terbaru.</string>
+</resources>
